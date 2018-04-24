@@ -1,0 +1,3 @@
+CryptX is a system built on top of [Node.js](https://nodejs.org), using [Express.js](https://expressjs.com/) as its main server framework and [PostgreSQL](https://www.postgresql.org) for its RDBMS. 
+
+CryptX is deployed to [Heroku](https://www.heroku.com) with CI enabled, meaning that builds happen automagically every time a commit is pushed to this repository. This also triggers Heroku to run the associated system tests, created by the code authors (written using the [chai](https://github.com/chaijs/chai) property extensions, run via [mocha](https://mochajs.org/)). 
