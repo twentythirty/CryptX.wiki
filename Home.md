@@ -11,3 +11,4 @@ CryptX is deployed to [Heroku](https://www.heroku.com) with CI enabled, meaning 
 
 Quick links:
 * To begin working with the CryptX codebase, please refer to the information on the [Getting Started](getting-started) page.
+* For a more detailed description of how the CI/CD process works, please refer to the [CryptX CI](cryptx-ci) page.
