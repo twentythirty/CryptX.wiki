@@ -1,5 +1,7 @@
 **Note**: this document assumes you have already prepared a working development environment on your machine to start making changes to CryptX and keep testing them. If you have not done so but would like to, the required information is on the [Getting Started](getting-started) page.
 
+**Note 2**: this document leaves out 2 important parts of the codebase: the `migrations` folder and the `tests` folder located at the sources root. This is because both are relatively complex topics with their own complete pages. To find out more about `tests` look [here](testing). Information on the `migrations` folder is [here](db-migration).
+
 ***
 
 ## Configuration
