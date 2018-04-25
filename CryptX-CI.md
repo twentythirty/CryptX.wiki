@@ -8,7 +8,7 @@ The pipelines are setup in such a way that, with every commit to this repository
 
 If a test requires certain environment parameters to run, those need to be set separately in the pipeline configuration screen (ex. for the `staging` pipeline that would be here: https://dashboard.heroku.com/pipelines/e5a77db5-deec-45ce-952f-e428be28834a/settings).
 
-After tests are successfully completed, the Continuous Deployment (CD) phase begins and Heroku builds the app for deployment purposes. This happens separately on in parallel for the `production` and the `staging` environments. 
+After tests are successfully completed, the Continuous Deployment (CD) phase begins and Heroku builds the app for deployment purposes. This happens separately in parallel for the `production` and the `staging` environments. 
 
 
 
