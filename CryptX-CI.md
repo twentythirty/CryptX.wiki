@@ -10,7 +10,7 @@ If a test requires certain environment parameters to run, those need to be set s
 
 After tests are successfully completed, the Continuous Deployment (CD) phase begins and Heroku builds the app for deployment purposes.
 
-In case of the `production` pipeline `cryptx-app`, the app is built with every successful commit to the `master` branch, but without a test run. As such, direct commits of untested code to `master` are discouraged
+In case of the `production` pipeline `cryptx-app`, the app is built with every successful commit to the `master` branch, but without a test run. As such, direct commits of untested code to `master` are discouraged. To run the tests locally, one would call `npm test` from the root source folder, assuming the `.env` file is correctly setup.
 
 
 
