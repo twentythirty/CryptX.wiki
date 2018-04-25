@@ -13,7 +13,7 @@ The instructions below work for either app in steps where a specific branch name
 * Get Heroku information on the app to confirm via `heroku info -a cryotx-app-staging`
 * Add Heroku keys via `heroku keys:add`
 * Run `npm install`
-* Copy the repository file `test.env` with the name `.env`. This file is setup to be ignored in by the VCS and can be used to give local values to app configuration parameters
+* Copy the repository file `test.env` with the name `.env`. This file is setup to be ignored by the VCS and can be used to give local values to app configuration parameters
 * In the file `.env`, replace the `DATABASE_URL` key value with your own local PostgresSQL database URL. If you are working with the staging DB, the proper URL can be obtained by looking at the current app parameters (by running `heroku config -a cryptx-app-staging`). Rule of thumb is to use a local DB in any situation where you don't have to risk changing the remote.
 * Run `npm start`
 
