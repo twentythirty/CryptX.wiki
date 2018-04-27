@@ -32,7 +32,7 @@ Views are transfer representations of the model objects described above. These u
 
 Controllers are described in files within the `controllers` directory. These are collections of client-facing functions that work with the request and response objects directly. Controllers __should__ be used to deserialize input parameters, passing them to associated services and then serializing the output of those services to pass it back in the response using the correct form.
 
-**Services**
+**Service**
 
 Technically a chunk of the **Model** code in classic MVC. Functions described in files in the `services` folder should contain core application logic, dealing with state changes and business rules. This provides a natural separation of concerns for the actual controllers and models, as those can remain responsible for managing views and describing persistent data, respectively.
 
