@@ -7,10 +7,10 @@ The instructions below work for either app in steps where a specific branch name
 * Install the Node runtime for your system from https://nodejs.org/en/
 * Install the Heroku CLI tools at https://devcenter.heroku.com/articles/heroku-cli
 * Clone the code repository to a folder of choice `git clone https://github.com/twentythirty/CryptX.git`
-* Got to the cloned folder, as the following commands are issued within it.
+* Got to the cloned folder, as the following commands are issued within it (`cd CryptX`).
 * Switch to the `staging` branch `git checkout staging` for prosperity.
 * Perform the Heroku CLI login steps `heroku login`
-* Get Heroku information on the app to confirm via `heroku info -a cryotx-app-staging`
+* Get Heroku information on the app to confirm via `heroku info -a cryptx-app-staging`
 * Add Heroku keys via `heroku keys:add`
 * Run `npm install`
 * Copy the repository file `test.env` with the name `.env`. This file is setup to be ignored by the VCS and can be used to give local values to app configuration parameters
