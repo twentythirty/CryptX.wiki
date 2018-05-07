@@ -13,5 +13,5 @@ Quick links:
 * To setup your work environment before delving into the CryptX codebase, please refer to the information on the [Getting Started](getting-started) page.
 * To get a quick overview of the various organisational aspects of the codebase, look [here](code-overview). 
 * For a more detailed description of how the CI/CD process works, please refer to the [CryptX CI](cryptx-ci) page.
-* For information on the database migration mechanisms, look [here](db-migration).
+* For information on the database migration mechanisms, look [here](db-management).
 * For information on tests, please refer to [Testing](testing).
